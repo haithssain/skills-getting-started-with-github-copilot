@@ -89,18 +89,40 @@ section h3 {
 }
 
 .participants-list {
-  padding-left: 22px;
+  list-style: none;
+  padding: 0;
   color: #333;
 }
 
 .participants-list li {
   margin: 4px 0;
-  padding-left: 2px;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.delete-participant {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  background-color: #c62828;
+  font-size: 15px;
+  line-height: 32px;
+  text-align: center;
+}
+
+.delete-participant:hover {
+  background-color: #a61b1b;
 }
 
 .participants-list .no-participants {
   list-style: none;
-  margin-left: -22px;
   color: #6b7280;
   font-style: italic;
 }
